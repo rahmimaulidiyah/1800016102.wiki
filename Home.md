@@ -12,6 +12,20 @@
 
 5. selanjutnya membuat folder di dalam xampp htdocs, dan memasukkan file hasil kodingan ke dalam folder tersebut.
 6. mengghidupkan xampp mysql dan apache.
+
+7. pada data D buat folder yang berisi file kodingan, selanjutnya klik kanan dan pilih git bash here
+8. selanjutnya pada gitbash ketikkan langkah-langkah berikut
+  * 1.  git init
+  * 2. git status ( biasanya merah pada filenya nanti muncul )  
+  * 3. git add .
+  * 4.git status ( filenya warna hijau muncul artinya file udah siap / udh ditambahkan )
+  * 5. git commit -m "first commit" yg no 5 ini kalo udh pernah first commit jgn sama
+  * 6. git remote add origin https://github.com/username github/namarepository.git
+  * 7. git push -u origin master
+
+![MINGW64__d_tekweb lanjut 2020_Tekweb Rahmi1800016102 13_06_2020 20_26_03](https://user-images.githubusercontent.com/62323462/84595305-5e0ac600-ae81-11ea-9e55-66b5ee0ae98d.png)
+
+
 7. selanjutnya pada web ketikkan localhost/latihan1/Biodata.html berikut hasilnya.
 
 ![(1) BTS 'Lights' Official MV - YouTube - Google Chrome 13_06_2020 19_16_35](https://user-images.githubusercontent.com/62324818/84569137-6219e380-adae-11ea-936d-0858ff6f4d50.png)
