@@ -13,13 +13,13 @@
 5. selanjutnya membuat folder di dalam xampp htdocs, dan memasukkan file hasil kodingan ke dalam folder tersebut.
 6. mengghidupkan xampp mysql dan apache.
 
-7. pada data D buat folder yang berisi file kodingan, selanjutnya klik kanan dan pilih git bash here
+7. membuat folder pada data D  yang berisi file kodingan, selanjutnya klik kanan dan pilih git bash here
 8. selanjutnya pada gitbash ketikkan langkah-langkah berikut
   *  git init
   *  git status ( biasanya merah pada filenya nanti muncul )  
   *  git add .
-  *  git status ( filenya warna hijau muncul artinya file udah siap / udh ditambahkan )
-  *  git commit -m "first commit" yg no 5 ini kalo udh pernah first commit jgn sama
+  *  git status ( filenya warna hijau muncul artinya file udah siap / sudah ditambahkan )
+  *  git commit -m "first commit" 
   *  git remote add origin https://github.com/username github/namarepository.git
   *  git push -u origin master
   *  selanjutnya memasukkan username dan password
